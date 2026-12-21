@@ -12,16 +12,9 @@ Every year a bank sets aside money for loans it expects not to be repaid. That e
 
 ## Findings
 
-<!-- TODO(you): this section is the point of the project. Replace it with two or
-three specific things you found, in your own words. Places to look:
-  - Which bank has the steepest slope, and does its error bar overlap the others?
-  - What happens to every slope when you leave fiscal 2021 out in the sidebar,
-    and what does that tell you about how much to trust the ranking?
-  - Fiscal 2023 to 2025: unemployment rose slowly but PCL ratios rose a lot.
-    What else changed in those years? (Look at the policy rate chart.)
-  - Why was PCL negative for RBC and TD in fiscal 2021? -->
-
-_To be written._
+- Loan-loss provisions jumped at every bank in fiscal 2020, when average unemployment rose from 5.7% to 9.2%. The PCL ratio was about 1.9 to 3.2 times its fiscal 2019 level at all five banks. At TD, for example, it went from 44.5 to 100.7 basis points of average loans.
+- The data cannot rank the banks by how sensitive they are to unemployment. The slopes range from 3.8 (CIBC) to 10.6 (Scotiabank) basis points per point of unemployment, but with only 9 or 10 yearly points per bank every error bar overlaps the others. Leaving out one year, fiscal 2021, raises every slope by about 40% to 110%.
+- Unemployment is not the whole story. In fiscal 2025 average unemployment (6.9%) was lower than in fiscal 2016 (7.1%), yet the PCL ratio was higher at all four banks that have 2016 data: TD 46.0 against 40.4, BMO 53.4 against 22.6, Scotiabank 60.9 against 49.4 and CIBC 40.8 against 35.7. Interest rates were much higher in fiscal 2023 to 2025 than in 2016, which is one possible reason, but this project does not test it.
 
 ## Results from the first run (2026-12-20)
 
@@ -146,7 +139,7 @@ When this was run on 2026-12-20, the banks' fiscal 2026 annual reports had been 
 - [x] Loans from OSFI, PCL ratio in basis points
 - [x] Unemployment and policy rate aligned to the fiscal year
 - [x] Scorecard app with sensitivity slopes and their uncertainty
-- [ ] Write the Findings section
+- [x] Write the Findings section
 - [ ] Deploy on Streamlit Community Cloud and link it above
 - [ ] Compare the OSFI loan totals with each bank's annual report, and settle the BMO 2016 and 2017 difference
 - [ ] Quarterly data from OSFI (returns P3 and M4), which also adds National Bank and makes it a true Big Six
